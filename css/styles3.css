@@ -1,0 +1,18 @@
+h1 {
+  color: #fefbd8;
+  font-family: verdana;
+  font-size: 400%;
+  background-color:#618685;
+  width: 400px;
+  margin: 0 auto;
+  text-align: center;
+}
+p {
+  color: #618685;
+  background-color:#fefbd8;
+  font-family: courier;
+  font-size: 400%;
+  border: 2px solid rgb(0, 0, 0);
+  padding: 100px;
+  margin: 50px;
+}
